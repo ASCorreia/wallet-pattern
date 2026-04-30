@@ -1,0 +1,19 @@
+[toolchain]
+package_manager = "yarn"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+wallet_pattern = "EbAc9ZH5cqVD2UH8viBeWxd7qBAMWqUbL1H4Yuxd18pp"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo test"
+test-ts = "yarn run ts-mocha -p tests_ts/tsconfig.json -t 1000000 tests_ts/tests.ts"
+
+[hooks]
